@@ -219,6 +219,10 @@
         <span>💡 InGenius</span>
         <span class="badge" id="b-ingenius">0</span>
       </button>
+      <button class="nav-btn" data-ch="Y Combinator">
+        <span>🟧 Y Combinator</span>
+        <span class="badge" id="b-yc">0</span>
+      </button>
     </nav>
     <div class="sidebar-footer">
       <div class="sidebar-schedule">
@@ -328,7 +332,7 @@
 
   <script>
     const SHEET_ID = "1MoK36TeB2cJdvPOPASvOnBX_XRwKcYeuiwzxnU2hMcY";
-    const CHANNELS = ["Veritasium", "Mark Rober", "Nick DiGiovanni", "CrunchLabs", "SpaceX", "InGenius"];
+    const CHANNELS = ["Veritasium", "Mark Rober", "Nick DiGiovanni", "CrunchLabs", "SpaceX", "InGenius", "Y Combinator"];
     const DAYS_ORDER = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 
     let videos = [];
@@ -531,6 +535,7 @@
       document.getElementById("b-crunchlabs").textContent = visibleVideos.filter(v => v.channel === "CrunchLabs").length;
       document.getElementById("b-spacex").textContent = visibleVideos.filter(v => v.channel === "SpaceX").length;
       document.getElementById("b-ingenius").textContent = visibleVideos.filter(v => v.channel === "InGenius").length;
+      document.getElementById("b-yc").textContent = visibleVideos.filter(v => v.channel === "Y Combinator").length;
       
       const count = visibleVideos.filter(v => watched.has(v.id)).length;
       document.getElementById("stat-watched").textContent = `${count} / ${visibleVideos.length}`;
